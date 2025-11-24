@@ -1,0 +1,9 @@
+C:/Users/Chris/C++ Projects/Video-to-ascii/build/CMakeFiles/Experimental.dir
+C:/Users/Chris/C++ Projects/Video-to-ascii/build/CMakeFiles/Nightly.dir
+C:/Users/Chris/C++ Projects/Video-to-ascii/build/CMakeFiles/Continuous.dir
+C:/Users/Chris/C++ Projects/Video-to-ascii/build/CMakeFiles/NightlyMemoryCheck.dir
+C:/Users/Chris/C++ Projects/Video-to-ascii/build/CMakeFiles/Video-to-ascii.dir
+C:/Users/Chris/C++ Projects/Video-to-ascii/build/CMakeFiles/PACKAGE.dir
+C:/Users/Chris/C++ Projects/Video-to-ascii/build/CMakeFiles/RUN_TESTS.dir
+C:/Users/Chris/C++ Projects/Video-to-ascii/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Chris/C++ Projects/Video-to-ascii/build/CMakeFiles/ZERO_CHECK.dir

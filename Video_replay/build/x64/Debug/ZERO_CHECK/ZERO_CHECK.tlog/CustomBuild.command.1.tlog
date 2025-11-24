@@ -1,0 +1,10 @@
+^C:\USERS\CHRIS\C++ PROJECTS\VIDEO_REPLAY\BUILD\CMAKEFILES\DBA80AB56F83EA8C20C2A51F9FD65BA1\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Chris/C++ Projects/Video_replay" "-BC:/Users/Chris/C++ Projects/Video_replay/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/Chris/C++ Projects/Video_replay/build/Video_replay.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Chris\C++ Projects\Video-to-ascii\build\CMakeFiles\b103fdb11c03db71ea8a35b4a4f2f250\Nightly.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Chris\C++ Projects\Video-to-ascii\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Chris\C++ Projects\Video-to-ascii\build\CMakeFiles\Nightly" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{0FF5ECAF-48D8-3F74-A209-FF698C4846DF}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

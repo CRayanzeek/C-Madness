@@ -1,0 +1,10 @@
+^C:\USERS\CHRIS\C++ PROJECTS\VIDEO-TO-ASCII\BUILD\CMAKEFILES\B103FDB11C03DB71EA8A35B4A4F2F250\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Chris/C++ Projects/Video-to-ascii" "-BC:/Users/Chris/C++ Projects/Video-to-ascii/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/Chris/C++ Projects/Video-to-ascii/build/Video-to-ascii.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
